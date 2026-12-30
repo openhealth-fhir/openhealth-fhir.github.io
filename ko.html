@@ -6,46 +6,11 @@
 <title>OpenHealth · 건강 기록을 위한 오픈소스 도구</title>
 <meta name="description" content="OpenHealth는 HL7 FHIR를 기반으로 전자의무기록과 개인 건강 정보를 연결합니다. 예시 차트를 열거나 합성 CT 영상을 살펴보세요.">
 <link rel="icon" href="logo.png">
-<link rel="stylesheet" href="style.css">
 <link rel="alternate" hreflang="en" href="https://openhealth-fhir.github.io/">
 <link rel="alternate" hreflang="ko" href="https://openhealth-fhir.github.io/ko.html">
 </head>
 <body>
-<header>
-<a class="brand" href="ko.html"><img src="logo.png" alt="">OpenHealth</a>
-<nav><a href="./" lang="en">English</a><a href="https://github.com/openhealth-fhir">GitHub ↗</a></nav>
-</header>
-<main>
-<section class="hero">
-<div>
-<small>HL7 FHIR &nbsp; / &nbsp; DICOM</small>
-<h1>건강 기록을 위한 오픈소스 도구</h1>
-<p>OpenHealth는 HL7 FHIR를 기반으로 전자의무기록과 개인 건강 정보를 연결합니다. 예시 차트를 열거나 합성 CT 영상을 살펴보세요.</p>
-<div class="actions">
-<a class="primary" href="/openhealth-web/">웹 데모 열기 →</a>
-<a href="#projects">프로젝트 보기 ↓</a>
-</div>
-</div>
-<figure>
-<a href="/openhealth-web/#imaging"><img src="imaging.png" width="1440" height="930" alt="합성 흉부 CT 단면과 3D 흉곽을 보여 주는 영상 뷰어 열기"></a>
-<figcaption>OpenHealth Web · 합성 흉부 CT</figcaption>
-</figure>
-</section>
-<section id="projects">
-<h2>프로젝트</h2>
-<div class="grid">
-<a href="https://github.com/openhealth-fhir/openhealth-web"><h3><span aria-hidden="true">↗</span>OpenHealth Web</h3><p>브라우저에서 차트와 FHIR 리소스, DICOM 영상을 확인하세요.</p></a>
-<a href="https://github.com/openhealth-fhir/openhealth-macos-emr"><h3><span aria-hidden="true">↗</span>macOS 전자의무기록</h3><p>개인용 차트를 Mac에 암호화해 저장하고 관리하세요.</p></a>
-<a href="https://github.com/openhealth-fhir/openhealth-swift-imaging-viewer"><h3><span aria-hidden="true">↗</span>SwiftUI 영상 뷰어</h3><p>SwiftUI로 만든 뷰어에서 DICOM 검사를 살펴보세요.</p></a>
-<a href="https://github.com/openhealth-fhir/openhealth-lib-imaging"><h3><span aria-hidden="true">↗</span>의료 영상 엔진</h3><p>Rust 기반 DICOM 및 3D 렌더링을 웹과 Swift 앱에 통합하세요.</p></a>
-<a href="https://github.com/openhealth-fhir/openhealth-domain"><h3><span aria-hidden="true">↗</span>FHIR 도메인 모델</h3><p>HL7 FHIR 기반의 Kotlin 모델로 건강 기록을 표현하세요.</p></a>
-<a href="https://github.com/openhealth-fhir/openhealth-domain-code"><h3><span aria-hidden="true">↗</span>임상 용어</h3><p>다국어 임상 코드와 국내 기존 시스템의 코드 매핑을 찾아보세요.</p></a>
-</div>
-</section>
-</main>
-<footer>
-<p>개발용 프로젝트입니다. 합성 데이터만 사용하세요. 인증된 의료기기나 실사용 전자의무기록 시스템이 아닙니다.</p>
-<a href="https://github.com/openhealth-fhir/openhealth-dev-rules">기여 가이드 ↗</a>
-</footer>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
